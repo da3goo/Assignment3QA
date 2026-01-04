@@ -9,7 +9,7 @@ import java.util.function.Function;
 
 public class Main extends Controller {
 
-    @Test//
+    @Test// //
     public void testAdvancedWaits() {
         test.info("Starting Waits Test");
 
